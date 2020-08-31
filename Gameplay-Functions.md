@@ -154,7 +154,7 @@ function createAsset(aKey) {
 
 ## spawnAsset()
 
-> is called inside `setInterval()` inside `startGame()`
+> is called by `setInterval()` inside `startGame()`
 
 > parameter `i` is used to determine the probability of spawning gifts vs. enemies
 
@@ -180,7 +180,7 @@ function spawnAsset(i){
 
 ## moveAssets()
 
-> is called inside `setInterval()` inside `startGame()`
+> is called by `setInterval()` inside `startGame()`
 
 > moves assets down the viewbox
 
@@ -214,8 +214,6 @@ function moveAssets(speed){
             if (lives <= 0) {
               gameOver.play();
               stopGame();
-              //reset gameboard
-              // save points to leaderboard
             }
           }
         } else {
@@ -230,9 +228,24 @@ function moveAssets(speed){
   };
 };
 ```
+* gets all dom elements with the class `asset`, only runs the rest of the function if at least one element exists
+* iterates over each `asset` via for loop
+  * gets `y` coordinate for current `asset`
+  * checks if `asset` is above the height of `player` `(y > 155)`
+    * if `false` => add `speed` (+10 or -10) to `y` and update y coordinate of `asset`
+    * if `true` => get x coordinates of `asset` and `player` and check if they are within range of each other
+      * if `false` => despawn `asset` by calling `remove()` on it
+      * if `true` => also despawns `asset`, but checks if `asset` type is `gift`
+        * if `true` (`gift`) => plays `catchGift` sound, adds 10 points to `score`, updates dom element
+        * if `false` (`enemy`) => plays `getHit` sound, removes 1 from `lives`, updates dom element
+          * if all `lives` are lost => plays `gameOver` sound, calls `stopGame()`
 
 ## shootEnemy()
+> called in `checkKey()` when spacebar is pressed
 
+> plays shooting sound effect, checks if enemy is above player (or within range)
+
+> if enemy is hit => despawns enemy, plays explosion sound effect and awards points
 ```javascript
 function shootEnemy(){
   // play sound effect
