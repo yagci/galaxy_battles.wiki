@@ -1,5 +1,10 @@
 1. **[Overview](home)**
 1. **[Documentation](documentation)**
+    - [General Concept](documentation#general-concept)
+    - [Limitations](documentation#limitations)
+    - [Game Concept](documentation#game-concept)
+    - [Code](documentation#code)
+    - [Enhancements](documentation#enhancements)
 1. **[Global Variables](global-variables)**
     - [defaultSetting](global-variables#defaultsetting)
     - [difSet](global-variables#difset)
