@@ -28,7 +28,28 @@ After deciding on having a movable player piece, I thought of those classic 8bit
 1. enemy (or monster)
 1. gift
 
-Since this idea was inspired by those arcade games, I instantly wanted to have a galaxy/space theme to go with it. I browsed SVG Icon libraries until I found a free pack that I liked and then I designed the rest of the UX based on that.
+Since this idea was inspired by those arcade games, I instantly wanted to have a galaxy/space theme to go with it. I browsed SVG Icon libraries until I found a free pack that I liked and then I designed the rest of the UX based on that. By using Bootstrap and GoogleFonts, as well as Fontawesome, the design process becomes quite easy. Only a few customizations are needed (see `custom.css`)
+
+All outside libraries are injected via a CDN (Content Delivery Network) to keep the folder structure as clean as possible. Only the required sound and svg files are added to the project folder (not the whole package they come with). As such we have a fairy simple file structure:
+
+```
+.
+├── index.html
+├── how-to.html
+├── play.html
+├── css/
+│   ├── custom.css
+├── js/
+│   ├── settings.js
+│   ├── custom.js
+│   ├── sounds.js
+│   └── play.js
+├── sfx/
+│   └── ...
+├── svg/
+│   └── ...
+└── README.md
+```
 
 
 ## Enhancements
