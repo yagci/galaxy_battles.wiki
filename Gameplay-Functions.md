@@ -72,6 +72,7 @@ function createPlayer(){
   gameboard.append(player);
 };
 ```
+
 ## checkKey()
 > runs when any key is pressed (`document.onkeydown`) in `play.html`
 
@@ -123,6 +124,18 @@ function moveplayer(calc){
 
 ## createAsset()
 
+> is called by `spawnAsset()` with parameter value = `gift` or `enemy`
+
+> creates svg image element, sets attributes, returns element to parent function
+
+> dynamic attributes: `id`, `x`, `class` and `path` to image
+
+> `path` and `class` taken from `aType`
+
+> `getRandomInt()` generates `x`
+
+> `id` takes first letter of `gift` or `enemy` and adds timestamp to make a **unique id** (currently no function, but might be useful for later enhancements
+
 ```javascript
 function createAsset(aKey) {
   var asset = document.createElementNS('http://www.w3.org/2000/svg', 'image');
@@ -141,6 +154,12 @@ function createAsset(aKey) {
 
 ## spawnAsset()
 
+> is called inside `setInterval()` inside `startGame()`
+
+> parameter `i` is used to determine the probability of spawning gifts vs. enemies
+
+> creates `asset` by calling `createAsset()` and placing it on the `viewbox`
+
 ```javascript
 function spawnAsset(i){
   if (Math.random() < i) {
@@ -154,8 +173,19 @@ function spawnAsset(i){
   $('#gameboard').append(asset);
 };
 ```
+* `math.random()` generates a number between `0` and `1`
+* `i` can only be `0.1` or `0.3` since the values are taken from `[difSet](../global-variables#difset)`
+* if random number is smaller than `i` => `gift` gets spawned
+* else => `enemy` gets spawned
 
 ## moveAssets()
+
+> is called inside `setInterval()` inside `startGame()`
+
+> moves assets down the viewbox
+
+> (!) steps inside function need to be broken into smaller functions
+> (only last else is the moving, everything else needs to be called as functions)
 
 ```javascript
 function moveAssets(speed){
