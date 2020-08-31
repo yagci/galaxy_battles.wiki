@@ -53,7 +53,7 @@ All outside libraries are injected via a CDN (Content Delivery Network) to keep 
 To make sure the folder structure is as clean and even as possible, there's a folder `css` even though there is only one file inside. This makes it easy to add more css files in the future or split them up into different files if the project should be improved upon. For that same reason is the function `getRandomInt()` the only function inside `custom.js`.
 
 ## Code
-For information on the code, either check out **the relevant sections of the wiki** or **the comments inside the files**.
+For information on the code, either check out **the relevant sections of the wiki** or the comments inside the files.
 
 1. [Settings Functions](settings-functions)
     > contains the functions declared inside `settings.js` and a short description of their usage
