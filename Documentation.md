@@ -9,7 +9,7 @@ The idea was to create a simple retro-ish browser game that allows user inputted
 - **Documentation of the project**. The documentation should provide _information about the topic and the content, the benefits for the user, the technologies used, the concept for the page structure and the navigation_. **The code is explained in the script files through comments.**
 
 ### Set by myself
-Initially, I planned to implement the game with a framework like Angular or vuejs. However, I wanted to test myself by only using javaScript (and jQuery) as well as a few libraries to create the game. This brings challenges of its own, but I have never before used the localStorage manually when creating a website/browser application, so I wanted to test myself.
+Initially, I planned to implement the game with a framework like Angular or vuejs. However, I wanted to test myself by only using javaScript (and jQuery) as well as a few libraries to create the game. This brings challenges of its own. However, I haven't ever used the localStorage manually when creating a website/browser application, so I wanted to test myself.
 
 ## Game Concept
 ### Initial Concept in Planning
@@ -24,7 +24,7 @@ Inititally the plan was to create a simple **clicker game**, that spawns assets 
 ### Final Concept
 After starting to look for inspiration on Codepen and other places (eg. vuejs or Angular Examples), I decided I wanted a game in which the user can actually move elements on the gameboard (svg viewbox). My personal preference for games are more like the initially planned clicker game, but I think for an implementation of interactive browser games the ability to have and move a player piece is more fun and engaging. It is also harder to code than just checking if the user has clicked the element.
 
-After deciding on having a movable player piece, I thought of those classic 8bit arcade games. Those were monsters are attacking and the player can either kill or avoid them. It is a game concept that is well known and doesn't require a lot of time to understand. To make things more dynamic and interesting, I decided to add two types of elements (called `asset` in the code):
+After deciding on having a movable player piece, I thought of those classic 8bit arcade games. Those where monsters are attacking and the player can either kill or avoid them. It is a game concept that is well known and doesn't require a lot of time to understand. To make things more dynamic and interesting, I decided to add two types of elements (called `asset` in the code):
 1. enemy (or monster)
 1. gift
 
@@ -81,7 +81,7 @@ For information on the code, either check out **the relevant sections of the wik
     > if no enemy is in reach => let the icon/image/svg reach the top of the viewbox and "fly out of view"
 - Changes to spawn rate and movement the longer the game is running
     > basically just setTimeout => clearInterval(spawn/move), setInterval(spawn/move, new time)
-- For more enhancements, check out **[Issues](https://github.com/yagci/galaxy_battles/issues)** with the label `enhancement`.
+- For more enhancements or known bugs/problems, check out **[Issues](https://github.com/yagci/galaxy_battles/issues)**
 
 ### What is missing?
 - CSS Animations
