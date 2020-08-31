@@ -46,6 +46,10 @@ All outside libraries are injected via a CDN (Content Delivery Network) to keep 
 │   └── play.js
 ├── sfx/
 │   └── ...
+├── static_html/
+│   ├── background.html
+│   ├── footer.html
+│   └── game_title.html
 ├── svg/
 │   └── ...
 └── README.md
