@@ -1,9 +1,9 @@
-# Gameplay Functions
-## startGame()
-## stopGame()
-## createPlayer()
-## movePlayer()
-## createAsset()
-## spawnAsset()
-## moveAssets()
-## shootEnemy()
+**Gameplay Functions**
+- startGame()
+- stopGame()
+- createPlayer()
+- movePlayer()
+- createAsset()
+- spawnAsset()
+- moveAssets()
+- shootEnemy()
