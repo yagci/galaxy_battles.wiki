@@ -2,8 +2,8 @@
 1. **[Documentation](documentation)**
 1. **Settings Functions**
     - [updateSettingForm()](settings-functions#updatesettingform)
-    - [resetSettings()](settings-functions#resetsettings)
     - [applySettings()](settings-functions#applysettings)
+    - [resetSettings()](settings-functions#resetsettings)
 1. **Custom Functions**
     - [getRandomInt()](custom-functions#getrandomint)
 1. **Sound Functions**
