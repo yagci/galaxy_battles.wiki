@@ -1,5 +1,8 @@
 1. **[Idea](idea)**
 1. **Settings Functions**
+    - [updateSettingForm()](settings-functions#updatesettingform)
+    - [resetSettings()](settings-functions#resetsettings)
+    - [applySettings()](settings-functions#applysettings)
 1. **Custom Functions**
     - [getRandomInt()](custom-functions#getrandomint)
 1. **Sound Functions**
