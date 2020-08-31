@@ -55,13 +55,15 @@ To make sure the folder structure is as clean and even as possible, there's a fo
 ## Code
 For information on the code, either check out **the relevant sections of the wiki** or the comments inside the files.
 
-1. [Settings Functions](settings-functions)
+### [Global Variables](global-variables)
+    > contains variables declared outside of functions and their usage
+### [Settings Functions](settings-functions)
     > contains the functions declared inside `settings.js` and a short description of their usage
-1. [Custom Functions](custom-functions)
+### [Custom Functions](custom-functions)
     > contains the functions declared inside `custom.js` and a short description of their usage
-1. [Sound Functions](sound-functions)
+### [Sound Functions](sound-functions)
     > contains the functions declared inside `sounds.js` and a short description of their usage
-1. [Gameplay Functions](gameplay-functions)
+### [Gameplay Functions](gameplay-functions)
     > contains the functions declared inside `play.js` and a short description of their usage
 
 ## Enhancements
