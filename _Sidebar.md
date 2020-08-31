@@ -30,5 +30,5 @@
     - [movePlayer()](gameplay-functions#moveplayer)
     - [createAsset()](gameplay-functions#createasset)
     - [spawnAsset()](gameplay-functions#spawnasset)
-    - [moveAssets()](gameplay-functions#moveasset)
+    - [moveAssets()](gameplay-functions#moveassets)
     - [shootEnemy()](gameplay-functions#shootenemy)
