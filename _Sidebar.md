@@ -1,6 +1,7 @@
 1. **[Idea](idea)**
 1. **Settings Functions**
 1. **Custom Functions**
+    - [getRandomInt()](custom-functions#getrandomint)
 1. **Sound Functions**
     - [createHowl()](sound-functions#createhowl)
 1. **Gameplay Functions**
