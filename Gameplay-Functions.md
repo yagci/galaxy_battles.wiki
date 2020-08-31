@@ -101,7 +101,138 @@ function checkKey(e) {
 ```
 
 ## movePlayer()
+> is called by `checkKey()`
+
+> moves player
+
+```javascript
+function moveplayer(calc){
+  playerMove.play();
+
+  var x = calc + parseInt(player.getAttribute('x'))
+
+  if (x > 0 && x < 440) {
+    player.setAttribute('x', x);
+  };
+};
+```
+* `calc` is either `10` or `-10`
+* playes sound effect `playerMove`
+* gets current x-coordinate of player and adds `calc` to it
+* if new x-coordinate is within the viewbox => set the new coordinate
+
 ## createAsset()
+
+```javascript
+function createAsset(aKey) {
+  var asset = document.createElementNS('http://www.w3.org/2000/svg', 'image');
+
+  asset.setAttribute('width', '32px');
+  asset.setAttribute('y', 0);
+  var unique = aKey.substring(0,1) + Date.now().toString();
+  asset.setAttribute('id', unique);
+  asset.setAttribute('x', getRandomInt(460));
+  asset.setAttribute('class', aType[aKey][0]);
+  asset.setAttributeNS('http://www.w3.org/1999/xlink', 'href', aType[aKey][1]);
+
+  return asset;
+};
+```
+
 ## spawnAsset()
+
+```javascript
+function spawnAsset(i){
+  if (Math.random() < i) {
+    var aKey = 'gift';
+  } else {
+    var aKey = 'enemy';
+  }
+
+  var asset = createAsset(aKey);
+
+  $('#gameboard').append(asset);
+};
+```
+
 ## moveAssets()
+
+```javascript
+function moveAssets(speed){
+  var assets = $('.asset');
+
+  if (assets.length > 0) {
+    for (var i = 0; i < assets.length; i++) {
+      var y = assets[i].getAttribute('y');
+      y = parseInt(y);
+
+      if (y > 155) {
+        var x = parseInt(assets[i].getAttribute('x'));
+        var playerX = parseInt($('#player')[0].getAttribute('x'));
+
+        if (x > playerX-50 && x < playerX+50) {
+          assets[i].remove();
+          if (assets[i].getAttribute('class') == 'asset gift') {
+            catchGift.play();
+            points += 10;
+            $('#score')[0].innerHTML = points;
+          } else {
+            getHit.play();
+            lives -= 1;
+            $('#lives')[0].innerHTML = '<i class="fas fa-heart"></i>'.repeat(lives);
+
+            if (lives <= 0) {
+              gameOver.play();
+              stopGame();
+              //reset gameboard
+              // save points to leaderboard
+            }
+          }
+        } else {
+          assets[i].remove();
+        }
+
+      } else {
+        var ny = y + speed;
+        assets[i].setAttribute('y', ny);
+      }
+    }
+  };
+};
+```
+
 ## shootEnemy()
+
+```javascript
+function shootEnemy(){
+  // play sound effect
+  // only shot not hit
+  shootLaser.play();
+
+  // get location of player (x)
+  var x = parseInt(player.getAttribute('x'));
+
+  // get range of location
+  // spawn is random but movement is always ten pixel
+  // so there needs to be a few pixel on each side that get counted too
+  var min = x - 5;
+  var max = x + 20;
+
+  // get locations of assets (x)
+  var assets = $('.asset');
+  for (var i = 0; i < assets.length; i++) {
+    if (assets[i].getAttribute('class') == 'asset enemy') {
+      var assetX = parseInt(assets[i].getAttribute('x'));
+
+      // check if asset in range of shot
+      if (assetX > min && assetX < max) {
+        assets[i].remove();
+        enemyHit.play();
+        points += 10;
+        $('#score')[0].innerHTML = points;
+      };
+    };
+  };
+};
+
+```
