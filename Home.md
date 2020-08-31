@@ -1,5 +1,8 @@
 Welcome to the galaxy_battles wiki!
 
+## [Idea](idea)
+contains the idea as well as the requirements and challenges set for this project
+
 ## [Settings Functions](settings-functions)
 contains the functions declared inside settings.js and a short description of their usage
 
