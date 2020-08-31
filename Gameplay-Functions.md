@@ -52,6 +52,11 @@ function stopGame() {
 ```
 
 ## createPlayer()
+> called in `startGame()`
+
+> creates svg image element, sets attributes and appends to svg viewbox
+
+> everything is static, except for `x` coordinate, which is a random number between 0-460
 
 ```javascript
 function createPlayer(){
@@ -67,8 +72,33 @@ function createPlayer(){
   gameboard.append(player);
 };
 ```
+## checkKey()
+> runs when any key is pressed (`document.onkeydown`) in `play.html`
 
+> if `spacebar` => calls `shootEnemy()`
 
+> if `left / right arrow` => `calc` is set to `-10 / 10` and calls `moveplayer(calc)`
+```javascript
+function checkKey(e) {
+  e = e || window.event;
+  var calc = 0;
+
+  if (e.keyCode == '32') {
+    // space bar
+    shootEnemy();
+  } else {
+    if (e.keyCode == '37') {
+      // left arrow
+      calc = -10;
+
+    } else if (e.keyCode == '39') {
+      // right arrow
+      calc = 10;
+    }
+    moveplayer(calc);
+  };
+};
+```
 
 ## movePlayer()
 ## createAsset()
