@@ -50,7 +50,11 @@ All outside libraries are injected via a CDN (Content Delivery Network) to keep 
 │   └── ...
 └── README.md
 ```
+To make sure the folder structure is as clean and even as possible, there's a folder `css` even though there is only one file inside. This makes it easy to add more css files in the future or split them up into different files if the project should be improved upon. For that same reason is the function `getRandomInt()` the only function inside `custom.js`.
+
+## Code
+For information on the code, see either the **relevant sections of the wiki** or check out **the comments inside the file**s.
 
 
 ## Enhancements
-_see Issues with label enhancement for more planned updates_
+For planned enhancements, check out **[Issues](https://github.com/yagci/galaxy_battles/issues)** with the label `enhancement`.
