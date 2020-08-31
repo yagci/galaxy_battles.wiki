@@ -67,4 +67,20 @@ For information on the code, either check out **the relevant sections of the wik
     > contains the functions declared inside `play.js` and a short description of their usage
 
 ## Enhancements
-For planned enhancements, check out **[Issues](https://github.com/yagci/galaxy_battles/issues)** with the label `enhancement`.
+
+### What should have been incluced?
+- Gun/Shooting/Laser svg
+    > each time the player shoots, an icon/image/svg element should move from the player characters current position upwards
+
+    > if an enemy is in reach => stop icon/image/svg from moving further and then play enemy hit sound
+
+    > if no enemy is in reach => let the icon/image/svg reach the top of the viewbox and "fly out of view"
+- Changes to spawn rate and movement the longer the game is running
+    > basically just setTimeout => clearInterval(spawn/move), setInterval(spawn/move, new time)
+- For more enhancements, check out **[Issues](https://github.com/yagci/galaxy_battles/issues)** with the label `enhancement`.
+
+### What is missing?
+- CSS Animations
+
+    > I feel like css animations are underused. the elements on the page are moving a lot, but I would have liked to add more custom animations for objects.
+
