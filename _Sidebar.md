@@ -1,5 +1,11 @@
 1. **[Overview](home)**
 1. **[Documentation](documentation)**
+1. **Global Variables**
+    - [defaultSetting](global-variables#defaultsetting)
+    - [difSet](global-variables#difset)
+    - [spdSet](global-variables#spdset)
+    - [aType](global-variables#atype)
+    - [Others](global-variables#others)
 1. **Settings Functions**
     - [updateSettingForm()](settings-functions#updatesettingform)
     - [applySettings()](settings-functions#applysettings)
