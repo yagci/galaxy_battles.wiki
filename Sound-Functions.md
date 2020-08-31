@@ -16,3 +16,12 @@ function createHowl(link, options) {
 };
 ```
 * to make arguments `loop` and `volume` optional, default values are set
+
+## anonymous event listener
+> if dom element with the class `btn` is clicked, play the sound `btnClick`
+
+```javascript
+$('.btn').click(function() {
+  btnClick.play();
+})
+```
