@@ -71,3 +71,5 @@ function resetSettings() {
 * selects dom input element by using `name` and the `value` of `defaultSettings`
 * sets `checked` to `true`
 * calls `applySettings()` to update background animation and music settings
+
+## anonymous event listener
