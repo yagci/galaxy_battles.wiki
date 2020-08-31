@@ -53,8 +53,16 @@ All outside libraries are injected via a CDN (Content Delivery Network) to keep 
 To make sure the folder structure is as clean and even as possible, there's a folder `css` even though there is only one file inside. This makes it easy to add more css files in the future or split them up into different files if the project should be improved upon. For that same reason is the function `getRandomInt()` the only function inside `custom.js`.
 
 ## Code
-For information on the code, see either the **relevant sections of the wiki** or check out **the comments inside the file**s.
+For information on the code, either check out **the relevant sections of the wiki** or **the comments inside the files**.
 
+1. [Settings Functions](settings-functions)
+    > contains the functions declared inside `settings.js` and a short description of their usage
+1. [Custom Functions](custom-functions)
+    > contains the functions declared inside `custom.js` and a short description of their usage
+1. [Sound Functions](sound-functions)
+    > contains the functions declared inside `sounds.js` and a short description of their usage
+1. [Gameplay Functions](gameplay-functions)
+    > contains the functions declared inside `play.js` and a short description of their usage
 
 ## Enhancements
 For planned enhancements, check out **[Issues](https://github.com/yagci/galaxy_battles/issues)** with the label `enhancement`.
