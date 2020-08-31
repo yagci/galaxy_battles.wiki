@@ -18,6 +18,7 @@
     - [startGame()](gameplay-functions#startgame)
     - [stopGame()](gameplay-functions#stopgame)
     - [createPlayer()](gameplay-functions#createplayer)
+    - [checkKey(e)](gameplay-functions#checkkey)
     - [movePlayer()](gameplay-functions#moveplayer)
     - [createAsset()](gameplay-functions#createasset)
     - [spawnAsset()](gameplay-functions#spawnasset)
