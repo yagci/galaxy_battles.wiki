@@ -1,1 +1,5 @@
-a
+## updateSettingForm()
+
+## resetSettings()
+
+## applySettings()
