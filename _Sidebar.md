@@ -10,6 +10,7 @@
     - [updateSettingForm()](settings-functions#updatesettingform)
     - [applySettings()](settings-functions#applysettings)
     - [resetSettings()](settings-functions#resetsettings)
+    - [unnamed event listener](settings-functions#unnamed-event-listener)
 1. **[Custom Functions](custom-functions)**
     - [getRandomInt()](custom-functions#getrandomint)
 1. **[Sound Functions](sound-functions)**
