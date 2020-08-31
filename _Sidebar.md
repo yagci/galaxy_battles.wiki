@@ -1,4 +1,4 @@
-#Gameplay Functions
+# Gameplay Functions
 ## startGame()
 ## stopGame()
 ## createPlayer()
