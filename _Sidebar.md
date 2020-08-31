@@ -1,8 +1,8 @@
-1. **[Idea](idea)**
-1. **Settings Functions**
-1. **Custom Functions**
-1. **Sound Functions**
-1. **Gameplay Functions**
+- **[Idea](idea)**
+- **Settings Functions**
+- **Custom Functions**
+- **Sound Functions**
+- **Gameplay Functions**
   - [startGame()](gameplay-functions#startgame)
   - [stopGame()](gameplay-functions#stopgame)
   - [createPlayer()](gameplay-functions#createplayer)
