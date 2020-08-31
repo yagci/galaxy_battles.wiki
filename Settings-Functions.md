@@ -73,3 +73,15 @@ function resetSettings() {
 * calls `applySettings()` to update background animation and music settings
 
 ## anonymous event listener
+> listens for changes in any dom element `input`
+
+> takes `name` and `value` from changed `input` and saves to `localStorage`
+
+> calls `applySettings()` to update settings
+
+```javascript
+$('input').change(function() {
+  localStorage.setItem(this.name, this.value);
+  applySettings();
+});
+```
