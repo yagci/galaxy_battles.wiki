@@ -1,5 +1,3 @@
-Welcome to the galaxy_battles wiki!
-
 ## [Documentation](documentation)
 contains the concept as well as the requirements, limitations and challenges set for this project
 
