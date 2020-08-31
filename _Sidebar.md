@@ -1,4 +1,4 @@
-1. **[Idea](idea)**
+1. **[Documentation](documentation)**
 1. **Settings Functions**
     - [updateSettingForm()](settings-functions#updatesettingform)
     - [resetSettings()](settings-functions#resetsettings)
