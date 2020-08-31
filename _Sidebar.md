@@ -2,6 +2,7 @@
 1. **Settings Functions**
 1. **Custom Functions**
 1. **Sound Functions**
+    - [createHowl()](sound-functions#createhowl)
 1. **Gameplay Functions**
     - [startGame()](gameplay-functions#startgame)
     - [stopGame()](gameplay-functions#stopgame)
