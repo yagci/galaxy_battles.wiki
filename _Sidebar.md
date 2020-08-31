@@ -10,11 +10,12 @@
     - [updateSettingForm()](settings-functions#updatesettingform)
     - [applySettings()](settings-functions#applysettings)
     - [resetSettings()](settings-functions#resetsettings)
-    - [unnamed event listener](settings-functions#unnamed-event-listener)
+    - [anonymous event listener](settings-functions#anonymous-event-listener)
 1. **[Custom Functions](custom-functions)**
     - [getRandomInt()](custom-functions#getrandomint)
 1. **[Sound Functions](sound-functions)**
     - [createHowl()](sound-functions#createhowl)
+    - [anonymous event listener](sound-functions#anonymous-event-listener)
 1. **[Gameplay Functions](gameplay-functions)**
     - [startGame()](gameplay-functions#startgame)
     - [stopGame()](gameplay-functions#stopgame)
