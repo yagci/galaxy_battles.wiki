@@ -9,7 +9,7 @@ The idea was to create a simple retro-ish browser game that allows user inputted
 - **Documentation of the project**. The documentation should provide _information about the topic and the content, the benefits for the user, the technologies used, the concept for the page structure and the navigation_. **The code is explained in the script files through comments.**
 
 ### Set by myself
-Initially, I planned to implement the game with a framework like Angular or vuejs. However, I wanted to test myself by only using javaScript (and jQuery) as well as a few libraries to create the game. This brings challenges of its own. However, I haven't ever used the localStorage manually when creating a website/browser application, so I wanted to test myself.
+Initially, I planned to implement the game with a framework like Angular or vuejs. However, I wanted to test myself by only using javaScript (and jQuery) as well as a few libraries to create the game. This brings challenges of its own. Also I never used the localStorage manually when creating a website/browser application, so I wanted to test myself.
 
 ## Game Concept
 ### Initial Concept in Planning
@@ -54,7 +54,7 @@ All outside libraries are injected via a CDN (Content Delivery Network) to keep 
 │   └── ...
 └── README.md
 ```
-To make sure the folder structure is as clean and even as possible, there's a folder `css` even though there is only one file inside. This makes it easy to add more css files in the future or split them up into different files if the project should be improved upon. For that same reason is the function `getRandomInt()` the only function inside `custom.js`.
+To make sure the folder structure is as clean and even as possible, there's a folder `css` even though there is only one file inside. This makes it easy to add more css files in the future or split them up into different files if the project should be improved upon. For that same reason `getRandomInt()` is the only function inside `custom.js`.
 
 ## Code
 For information on the code, either check out **the relevant sections of the wiki** or the comments inside the files.
